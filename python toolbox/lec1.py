@@ -1,0 +1,20 @@
+import numpy as np
+# a=np.array([1,2,3])
+# print("Array()",a)
+# b=np.arange(6).reshape(2,3).    #restructure the array
+# print("Arange()",b)
+# #script input
+# c=np.matrix('1,2;3,4')
+# print("Via script input: ",c)
+# b=np.zeros([2,3],dtype=int)
+# print("zaeros",b)
+# c=np.zeros([2,3])
+# print("zeros",c)
+# d=np.full([2,3],10)
+# print("full",d)
+# e=np.empty([3,3])
+# print("empty",e)
+# f=np.ones([2,3])
+# print("ones",f)
+# g=np.ones([2,3],dtype=int)
+# print("ones",g)
